@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – FinanceTracker</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <p><a href="../">← FinanceTracker</a></p>
+    <h1>FinanceTracker Privacy Policy</h1>
+    <p><em>Last updated: December 21, 2026</em></p>
+
+    <p>FinanceTracker is a personal expense-tracking app for macOS, Linux and Android. This policy explains what data the app handles and where it goes.</p>
+
+    <h2>Summary</h2>
+    <ul>
+      <li><strong>No servers.</strong> FinanceTracker has no backend. The developer never receives, stores or can see your financial data.</li>
+      <li><strong>No telemetry, analytics or ads.</strong> The app does not collect usage data and contains no third-party tracking or advertising SDKs.</li>
+      <li><strong>Your data stays with you.</strong> Data is stored in an encrypted database on your own devices and, if you turn on sync, in <strong>your own</strong> Google Drive, end-to-end encrypted with a passphrase only you know.</li>
+    </ul>
+
+    <h2>Data stored on your devices</h2>
+    <p>Accounts, categories, transactions, notes and statement lines you import are stored locally in an encrypted (SQLCipher) database. Statement files (PDF, JPG, PNG) are read and processed <strong>on your computer only</strong>. They are never uploaded anywhere by the app.</p>
+
+    <h2>Google account and Google Drive</h2>
+    <p>If you choose to sign in with Google, the app requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope. This allows it to create files in your Google Drive and access <strong>only the files it created</strong>. It cannot see any of your other Drive files.</p>
+    <p>The app uses this access only to:</p>
+    <ul>
+      <li>store end-to-end encrypted sync files and backups in a <code>FinanceTracker</code> folder in your Drive, and</li>
+      <li>write export files (CSV, XLSX, Google Sheets) that you explicitly request.</li>
+    </ul>
+    <p>Sync files are encrypted on your device with AES-256-GCM before upload, using a key protected by your passphrase and recovery key. Google and the developer cannot read them.</p>
+    <p>Sign-in tokens are stored in your device's secure storage (Keychain, Android Keystore or the Linux secret service) and are sent only to Google.</p>
+
+    <h3>Google API Services User Data Policy</h3>
+    <p>FinanceTracker's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data obtained through Google APIs is not sold, not used for advertising, not transferred to third parties, and not used to train AI or machine-learning models.</p>
+
+    <h2>Data sharing</h2>
+    <p>FinanceTracker does not share your data with anyone. Data leaves your device only when you sync to your own Google Drive or export a file yourself.</p>
+
+    <h2>Data deletion</h2>
+    <ul>
+      <li><strong>On your device:</strong> uninstall the app or use <em>Settings → Reset app</em>.</li>
+      <li><strong>In Google Drive:</strong> delete the <code>FinanceTracker</code> folder from your Drive.</li>
+      <li><strong>Revoke access:</strong> remove FinanceTracker at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>FinanceTracker is not directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>Changes to this policy are published on this page with a new "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="https://github.com/sunny72835/financetracker-site/issues">open an issue</a>, or use the support email shown on the app's Google sign-in consent screen.</p>
+  </main>
+</body>
+</html>
